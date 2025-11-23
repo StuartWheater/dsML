@@ -1,0 +1,19 @@
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>/404.html</loc></url>
+<url><loc>/LICENSE-text.html</loc></url>
+<url><loc>/authors.html</loc></url>
+<url><loc>/index.html</loc></url>
+<url><loc>/reference/centerDS.html</loc></url>
+<url><loc>/reference/dummiesDS.html</loc></url>
+<url><loc>/reference/dummies_transformationDS.html</loc></url>
+<url><loc>/reference/dummy_probabilityDS.html</loc></url>
+<url><loc>/reference/index.html</loc></url>
+<url><loc>/reference/kmeans.assign_resultDS.html</loc></url>
+<url><loc>/reference/kmeansDS.html</loc></url>
+<url><loc>/reference/knnDS.html</loc></url>
+<url><loc>/reference/ml_scaleDS.html</loc></url>
+<url><loc>/reference/scatterPlotGGDS.html</loc></url>
+<url><loc>/reference/subset_by_typeDS.html</loc></url>
+<url><loc>/reference/svdDS.html</loc></url>
+</urlset>
+
