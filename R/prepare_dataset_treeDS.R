@@ -1,16 +1,16 @@
 #' @title 
 #'
-#' @param object 
-#' @param questions 
+#' @param object basis of dataset tree
+#' @param questions criterion for preperation
 #'
-#' @return
+#' @return the prepared dataset tree
 #' @export
 #'
 prepare_dataset_treeDS <- function(object, questions){
   
   #############################################################
   # MODULE 1: CAPTURE THE nfilter SETTINGS                    #
-  thr <- dsBase:::listDisclosureSettingsDS()                  #
+  thr <- dsBase::listDisclosureSettingsDS()                   #
   #nfilter.tab <- as.numeric(thr$nfilter.tab)                 #
   #nfilter.glm <- as.numeric(thr$nfilter.glm)                 #
   nfilter.subset <- as.numeric(thr$nfilter.subset)            #

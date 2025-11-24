@@ -1,5 +1,5 @@
 Package: dsML
-Title: DataSHIELD server site machine learning functions.
+Title: DataSHIELD server site machine learning functions
 Version: 0.1.0.9000
 Description: What the package does (one paragraph).
 Authors@R: c(person(given = "Xavier",
@@ -12,6 +12,11 @@ Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Depends:
+    R (>= 3.5.0)
 Imports:
-  mlr,
-  dsBase (>= 6.3.0)
+    RANN,
+    data.table,
+    mlr,
+    wkb,
+    dsBase

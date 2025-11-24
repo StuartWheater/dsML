@@ -1,11 +1,10 @@
 #' Title
 #'
-#' @param x 
+#' @param x basis for dummy probability
 #'
-#' @return
+#' @return the dummy probability
 #' @export
 #'
-#' @examples
 dummy_probabilityDS <- function(x){
   
   thr <- dsBase::listDisclosureSettingsDS()

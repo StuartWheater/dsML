@@ -12,7 +12,7 @@ ml_scaleDS <- function(table, ...){
   
   dots <- unlist(list(...))
   
-  if(all("numeric" %in% class(table))){
+  if(all(c("numeric") %in% class(table))){
     # Integrity check
     if(length(dots) != 1){
       stop("Too many dot arguments passed, only one needed")
@@ -34,4 +34,4 @@ ml_scaleDS <- function(table, ...){
   
 }
 # ASSIGN FUNCTION
-# scaleDS
+# ml_scaleDS
